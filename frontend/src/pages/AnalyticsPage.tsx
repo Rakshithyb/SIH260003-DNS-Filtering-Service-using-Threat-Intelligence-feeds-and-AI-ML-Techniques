@@ -20,12 +20,12 @@ const AnalyticsPage = () => {
           <p className="mt-1 font-body-sm text-on-surface-variant">Real-time DNS filtering metrics and threat intelligence data.</p>
         </div>
         <div className="flex items-center gap-3">
-          <div className="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface-container px-3 py-1.5 cursor-pointer">
+          <button type="button" className="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface-container px-3 py-1.5 cursor-pointer">
             <Calendar size={16} className="text-on-surface-variant" />
             <span className="font-body-sm text-on-surface">Last 24 Hours</span>
             <ChevronDown size={16} className="text-on-surface-variant" />
-          </div>
-          <button className="premium-button px-4 py-2 font-body-sm text-on-surface">
+          </button>
+          <button type="button" className="premium-button px-4 py-2 font-body-sm text-on-surface">
             Export Report
           </button>
         </div>

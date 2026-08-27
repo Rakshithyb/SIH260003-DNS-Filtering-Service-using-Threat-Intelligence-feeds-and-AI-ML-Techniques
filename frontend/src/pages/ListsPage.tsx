@@ -58,6 +58,8 @@ const ListsPage = () => {
       <div className="border-b border-outline-variant">
         <div className="flex gap-6">
           <button 
+            type="button"
+            aria-current={activeTab === 'blocklist' ? 'page' : undefined}
             onClick={() => handleTabChange('blocklist')}
             className={`border-b-2 pb-3 font-body-md transition-colors ${
               activeTab === 'blocklist' 
@@ -68,6 +70,8 @@ const ListsPage = () => {
             Blocklist
           </button>
           <button 
+            type="button"
+            aria-current={activeTab === 'allowlist' ? 'page' : undefined}
             onClick={() => handleTabChange('allowlist')}
             className={`border-b-2 pb-3 font-body-md transition-colors ${
               activeTab === 'allowlist' 
@@ -155,7 +159,7 @@ const ListsPage = () => {
                   className="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-1.5 pl-9 font-body-sm text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                 />
               </div>
-              <button className="premium-button flex items-center gap-2 px-3 py-1.5 font-body-sm text-on-surface">
+              <button type="button" className="premium-button flex items-center gap-2 px-3 py-1.5 font-body-sm text-on-surface">
                 <Filter size={16} /> Filter
               </button>
             </div>
@@ -193,6 +197,8 @@ const ListsPage = () => {
                         <td className="px-6 py-4 font-code-sm text-xs text-on-surface-variant">{new Date(entry.dateAdded).toLocaleDateString()}</td>
                         <td className="px-6 py-4 text-right">
                           <button 
+                            type="button"
+                            aria-label="Remove entry"
                             onClick={() => handleRemove(entry.id)}
                             className="text-on-surface-variant hover:text-error transition-colors"
                           >

@@ -107,7 +107,7 @@ const IncidentsPage: React.FC = () => {
             <option value="resolved">Status: Resolved</option>
             <option value="all">Status: All</option>
           </select>
-          <button className="premium-button flex items-center gap-2 px-3 py-1.5 font-body-sm text-on-surface">
+          <button type="button" className="premium-button flex items-center gap-2 px-3 py-1.5 font-body-sm text-on-surface">
             <Filter size={16} /> Filter
           </button>
         </div>
@@ -173,6 +173,7 @@ const IncidentsPage: React.FC = () => {
                     <div className="flex flex-col gap-2">
                       {inc.status === 'active' ? (
                         <button 
+                          type="button"
                           onClick={(e) => { e.stopPropagation(); updateIncidentStatus(inc.id, 'resolved'); }}
                           className="premium-button text-success border border-success/30 px-3 py-1.5 font-body-sm"
                         >
@@ -180,6 +181,7 @@ const IncidentsPage: React.FC = () => {
                         </button>
                       ) : (
                         <button 
+                          type="button"
                           onClick={(e) => { e.stopPropagation(); updateIncidentStatus(inc.id, 'active'); }}
                           className="premium-button text-on-surface px-3 py-1.5 font-body-sm"
                         >
@@ -292,6 +294,7 @@ const IncidentsPage: React.FC = () => {
                   
                   <div className="flex gap-3 mt-4">
                     <button 
+                      type="button"
                       onClick={async () => {
                         try {
                           await fetch(`http://localhost:8000/api/incidents/${selectedIncident.id}/action`, {
@@ -313,6 +316,7 @@ const IncidentsPage: React.FC = () => {
                     </button>
                     
                     <button 
+                      type="button"
                       onClick={async () => {
                         try {
                           await fetch(`http://localhost:8000/api/incidents/${selectedIncident.id}/action`, {

@@ -51,6 +51,7 @@ const LiveFeedPage = () => {
             <span className="font-code-sm text-on-surface-variant">{isPaused ? 'Paused' : 'Live'}</span>
           </div>
           <button
+            type="button"
             onClick={() => setIsPaused(!isPaused)}
             className="premium-button px-4 py-2 font-body-sm text-on-surface"
           >
@@ -75,18 +76,24 @@ const LiveFeedPage = () => {
             </div>
             <div className="flex gap-2">
               <button
+                type="button"
+                aria-pressed={filter === 'all'}
                 onClick={() => setFilter('all')}
                 className={`rounded-lg px-3 py-1.5 font-body-sm transition-colors ${filter === 'all' ? 'bg-surface-container-highest text-on-surface' : 'text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface'}`}
               >
                 All
               </button>
               <button
+                type="button"
+                aria-pressed={filter === 'blocked'}
                 onClick={() => setFilter('blocked')}
                 className={`rounded-lg px-3 py-1.5 font-body-sm transition-colors ${filter === 'blocked' ? 'bg-surface-container-highest text-on-surface' : 'text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface'}`}
               >
                 Blocked
               </button>
               <button
+                type="button"
+                aria-pressed={filter === 'allowed'}
                 onClick={() => setFilter('allowed')}
                 className={`rounded-lg px-3 py-1.5 font-body-sm transition-colors ${filter === 'allowed' ? 'bg-surface-container-highest text-on-surface' : 'text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface'}`}
               >
@@ -164,7 +171,7 @@ const LiveFeedPage = () => {
             <div className="px-6 py-4 border-b border-outline-variant/30 flex items-center justify-between bg-transparent relative flex-shrink-0">
               {selectedQuery.verdict === 'blocked' && <div className="absolute bottom-0 left-0 w-full h-[1px] bg-gradient-to-r from-error/50 to-transparent"></div>}
               <h3 className="font-headline-sm text-on-surface">Query Details</h3>
-              <button onClick={() => setSelectedQuery(null)} className="text-on-surface-variant hover:text-on-surface transition-colors">
+              <button type="button" aria-label="Close query details" onClick={() => setSelectedQuery(null)} className="text-on-surface-variant hover:text-on-surface transition-colors">
                 <X size={20} />
               </button>
             </div>
@@ -287,13 +294,14 @@ const LiveFeedPage = () => {
             <div className="p-4 border-t border-outline-variant/30 bg-transparent flex gap-2 flex-shrink-0">
               {selectedQuery.verdict !== 'allowed' && (
                 <button
+                  type="button"
                   onClick={() => handleMarkFalsePositive(selectedQuery.id)}
                   className="premium-button flex-1 text-primary py-2 font-body-sm font-medium"
                 >
                   Mark as False Positive
                 </button>
               )}
-              <button className="premium-button text-on-surface w-10 p-0 hover:bg-surface-variant transition-colors" title="Copy Details">
+              <button type="button" className="premium-button text-on-surface w-10 p-0 hover:bg-surface-variant transition-colors" title="Copy Details" aria-label="Copy Details">
                 <Copy size={20} />
               </button>
             </div>

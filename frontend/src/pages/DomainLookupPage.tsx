@@ -78,6 +78,7 @@ const DomainLookupPage = () => {
           <button 
             type="submit"
             disabled={loading}
+            aria-busy={loading}
             className="premium-button px-6 py-3 font-body-md font-medium text-primary border border-primary/50 disabled:opacity-50"
           >
             {loading ? 'Analyzing...' : 'Analyze Domain'}

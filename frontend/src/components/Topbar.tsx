@@ -50,7 +50,7 @@ const Topbar = () => {
             </div>
           </div>
         </div>
-        <button className="flex h-8 w-8 items-center justify-center rounded-full bg-surface-container-highest text-on-surface hover:bg-surface-variant transition-colors">
+        <button type="button" aria-label="Notifications" className="flex h-8 w-8 items-center justify-center rounded-full bg-surface-container-highest text-on-surface hover:bg-surface-variant transition-colors">
           <Bell size={16} />
         </button>
       </div>

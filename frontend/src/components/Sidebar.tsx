@@ -94,6 +94,7 @@ const Sidebar = () => {
           </Link>
           
           <button
+            type="button"
             onClick={handleLogout}
             className="relative flex items-center gap-4 px-3 py-3 rounded-2xl transition-all duration-300 group text-white/60 hover:text-white hover:bg-white/5 hover:drop-shadow-[0_0_10px_rgba(255,255,255,0.6)] w-full text-left"
           >

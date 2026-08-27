@@ -117,10 +117,10 @@ const DevicesPage: React.FC = () => {
                               className="rounded border border-outline bg-surface px-2 py-1 text-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary w-40"
                               autoFocus
                             />
-                            <button onClick={() => handleRename(device.id)} className="text-success hover:text-success/80">
+                            <button type="button" aria-label="Confirm rename" onClick={() => handleRename(device.id)} className="text-success hover:text-success/80">
                               <Check size={16} />
                             </button>
-                            <button onClick={() => setEditingId(null)} className="text-error hover:text-error/80">
+                            <button type="button" aria-label="Cancel rename" onClick={() => setEditingId(null)} className="text-error hover:text-error/80">
                               <X size={16} />
                             </button>
                           </div>
@@ -130,9 +130,11 @@ const DevicesPage: React.FC = () => {
                               {device.displayName || device.hostname || "Unknown Device"}
                             </h3>
                             <button 
+                              type="button"
                               onClick={() => { setEditingId(device.id); setEditName(device.displayName || device.hostname || ''); }}
                               className="text-on-surface-variant hover:text-primary transition-colors"
                               title="Rename Device"
+                              aria-label="Rename Device"
                             >
                               <Edit2 size={14} />
                             </button>

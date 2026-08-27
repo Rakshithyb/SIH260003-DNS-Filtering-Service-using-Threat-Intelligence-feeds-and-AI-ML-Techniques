@@ -62,6 +62,7 @@ const SettingsPage = () => {
         </div>
         <div className="flex items-center gap-3">
           <button 
+            type="button"
             onClick={handleDiscard}
             disabled={saving}
             className="premium-button px-4 py-2 font-body-sm text-on-surface disabled:opacity-50"
@@ -69,6 +70,7 @@ const SettingsPage = () => {
             Discard Changes
           </button>
           <button 
+            type="button"
             onClick={handleSave}
             disabled={saving}
             className="premium-button px-4 py-2 font-body-sm text-primary border border-primary/50 disabled:opacity-50 flex items-center gap-2"
@@ -84,7 +86,9 @@ const SettingsPage = () => {
         <div className="flex gap-6 min-w-max">
           {['General', 'Security Policies', 'Team', 'API & Integrations'].map((tab) => (
             <button 
+              type="button"
               key={tab}
+              aria-current={activeTab === tab ? 'page' : undefined}
               onClick={() => setActiveTab(tab)}
               className={`border-b-2 pb-3 font-body-md transition-colors ${
                 activeTab === tab 
@@ -225,7 +229,7 @@ const SettingsPage = () => {
           <div className="glass-card p-5">
             <h3 className="font-headline-sm text-on-surface mb-2">Need help?</h3>
             <p className="font-body-sm text-on-surface-variant mb-4">Review our documentation for detailed guidance on security policies.</p>
-            <button className="w-full premium-button px-4 py-2 font-body-sm text-on-surface">
+            <button type="button" className="w-full premium-button px-4 py-2 font-body-sm text-on-surface">
               View Documentation
             </button>
           </div>

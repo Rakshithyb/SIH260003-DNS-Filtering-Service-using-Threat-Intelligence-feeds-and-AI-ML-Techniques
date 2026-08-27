@@ -418,7 +418,7 @@ class AegisDNSProtocol(asyncio.DatagramProtocol):
                 import asyncio
                 event_data = {
                     "id": q.id,
-                    "timestamp": q.timestamp.isoformat(),
+                    "timestamp": q.timestamp.isoformat() + "Z",
                     "domain": q.domain,
                     "sourceIp": q.source_ip,
                     "deviceDisplayName": device_display_name,

@@ -19,7 +19,7 @@ def get_recent_queries(limit: int = FastApiQuery(50, ge=1, le=1000), db: Session
     for q, d in queries_with_devices:
         q_dict = {
             "id": q.id,
-            "timestamp": q.timestamp.isoformat(),
+            "timestamp": q.timestamp.isoformat() + "Z",
             "domain": q.domain,
             "source_ip": q.source_ip,
             "verdict": "allowed" if q.verdict == "allow" else q.verdict,
