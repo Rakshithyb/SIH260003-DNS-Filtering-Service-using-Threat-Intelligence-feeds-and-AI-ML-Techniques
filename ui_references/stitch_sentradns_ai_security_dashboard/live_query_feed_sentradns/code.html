@@ -1,0 +1,303 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary-fixed":"#001a42","primary-fixed":"#d8e2ff","outline-variant":"#424754","on-surface-variant":"#c2c6d6","on-tertiary-container":"#3e2400","primary-fixed-dim":"#adc6ff","on-primary":"#002e6a","primary-container":"#4d8eff","secondary":"#ffb3ad","on-error":"#690005","surface-dim":"#0f131e","error-container":"#93000a","inverse-on-surface":"#2c303c","secondary-fixed":"#ffdad7","secondary-fixed-dim":"#ffb3ad","on-background":"#dfe2f2","surface-container-lowest":"#0a0e19","on-primary-container":"#00285d","tertiary":"#ffb95f","on-surface":"#dfe2f2","surface-container":"#1b1f2b","tertiary-container":"#ca8100","background":"#0f131e","surface-variant":"#313441","tertiary-fixed":"#ffddb8","tertiary-fixed-dim":"#ffb95f","surface-container-highest":"#313441","on-primary-fixed-variant":"#004395","on-secondary-fixed-variant":"#930013","inverse-surface":"#dfe2f2","on-secondary":"#68000a","on-tertiary":"#472a00","surface-container-low":"#171b27","surface-container-high":"#262a36","inverse-primary":"#005ac2","outline":"#8c909f","on-secondary-container":"#ffaea8","surface-bright":"#353945","error":"#ffb4ab","on-secondary-fixed":"#410004","on-tertiary-fixed-variant":"#653e00","surface-tint":"#adc6ff","on-error-container":"#ffdad6","primary":"#adc6ff","surface":"#0f131e","on-tertiary-fixed":"#2a1700","secondary-container":"#a40217"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin":"24px","container-max":"1440px","gutter":"16px","unit":"4px"},"fontFamily":{"body-md":["Inter"],"code-sm":["JetBrains Mono"],"body-sm":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"],"label-caps":["Inter"],"headline-sm":["Inter"],"code-md":["JetBrains Mono"]},"fontSize":{"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"code-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg":["30px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"700"}],"headline-sm":["18px",{"lineHeight":"26px","fontWeight":"500"}],"code-md":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-background"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low border-r border-outline-variant z-50 flex flex-col"><div class="h-16 flex items-center px-6 border-b border-outline-variant gap-3"><img alt="SentraDNS Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD67myTAAcA_aeLIZZoyxB1lZiuKRK2WVnfmO7QTqwTXldxU7klO9DcJ62K4nCd4xOwfiwDcKMZI4V2dkB0d5ecMdNl9XrPSITrmJ95qAFC1-qTdPi8ade-bWpVe4fkaG1yuNktJTuS4x8_5oR0AB8TsE6MkdPo8cjpEkxpOMoY8wJtcjPM71qtccNtivuf5B_-8lAPrglQZDVfUW3MEtEV_ooTfTb1nPvv5VYdzrIWgUthI2mASZYm_A"/><span class="font-headline-sm text-headline-sm text-on-surface">SentraDNS</span></div><nav class="flex-1 px-4 py-6 space-y-2" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_0_15px_rgba(59,130,246,0.1)]"><a aria-current="page" class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200 group bg-primary-container text-on-primary-container font-semibold shadow-[0_0_15px_rgba(59,130,246,0.1)]" data-path="live-feed" href="#"><span class="material-symbols-outlined text-[20px]">sensors</span><span class="font-body-md text-body-md">Live Feed</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="analytics" href="#"><span class="material-symbols-outlined text-[20px]">monitoring</span><span class="font-body-md text-body-md">Analytics</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="domain-lookup" href="#"><span class="material-symbols-outlined text-[20px]">search</span><span class="font-body-md text-body-md">Domain Lookup</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="allow-block-lists" href="#"><span class="material-symbols-outlined text-[20px]">verified_user</span><span class="font-body-md text-body-md">Allow/Block Lists</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-body-md text-body-md">Settings</span></a></nav></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container/80 backdrop-blur-xl border-b border-outline-variant z-40 flex items-center justify-between px-margin"><div class="flex-1 max-w-xl mx-auto flex items-center bg-surface-container-lowest border border-outline-variant rounded-full px-4 py-1.5 gap-2"><span class="material-symbols-outlined text-outline text-[20px]">search</span><input class="bg-transparent border-none focus:ring-0 text-body-sm font-body-sm w-full text-on-surface placeholder:text-outline" placeholder="Query CIDR, Domain or IP..." type="text"/></div><div class="flex items-center gap-6"><div class="flex items-center gap-2"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary"></span></span><span class="font-label-caps text-label-caps text-tertiary uppercase">Monitoring Active</span></div><div class="h-8 w-[1px] bg-outline-variant"></div><img alt="Profile" class="w-9 h-9 rounded-full object-cover border border-outline-variant hover:border-primary transition-colors cursor-pointer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1XurdBS30109n1Yxpn7cXYCvaULVAJwhg5Ma0aBYzgSmIpiqi6ywHGLl2a_4XM1vSXr_KYXETVg07MpZcZyh_mL-68No7SRGcyn4ED2d8OjB74MGXDVCE8sV9Pyc0jW0ewNqUcCWlSEQXM0BWOBOiQayalSs0OkUywSQ9Ide_AFXBH5n9qvkvc7MPejv6SWKuywpNhLb0rwgF3TtBibQkHVgKM-bdkYWXLm6JpWLJPIeOYIIDpuELVw"/></div></header><main class="relative pt-16 min-h-screen bg-background"><div class="flex flex-col w-full relative">
+<!-- Top Stat Cards -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-margin">
+<!-- Total Queries Today -->
+<div class="bg-surface-container rounded-xl p-4 shadow-sm relative overflow-hidden group">
+<div class="flex justify-between items-start mb-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Total Queries Today</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px]">dns</span>
+</div>
+<div class="font-headline-lg text-headline-lg text-on-surface">1,204,592</div>
+<div class="mt-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary">trending_up</span>
+<span class="font-body-sm text-body-sm text-tertiary">+12.4% vs yesterday</span>
+</div>
+<!-- Background Graphic -->
+<div class="absolute bottom-0 right-0 w-32 h-16 opacity-10 pointer-events-none">
+<svg class="w-full h-full text-on-surface" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 100 30">
+<path d="M0,30 L10,25 L20,28 L30,15 L40,18 L50,5 L60,10 L70,2 L80,8 L90,0 L100,5" stroke-linejoin="round"></path>
+</svg>
+</div>
+</div>
+<!-- Blocked -->
+<div class="bg-surface-container rounded-xl p-4 shadow-sm relative overflow-hidden group">
+<div class="flex justify-between items-start mb-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Blocked</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px]">block</span>
+</div>
+<div class="font-headline-lg text-headline-lg text-error">42,108</div>
+<div class="mt-2 flex items-center gap-2">
+<span class="font-code-sm text-code-sm text-on-surface-variant">3.5% of total</span>
+</div>
+</div>
+<!-- Flagged -->
+<div class="bg-surface-container rounded-xl p-4 shadow-sm relative overflow-hidden group">
+<div class="flex justify-between items-start mb-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Flagged</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px]">warning</span>
+</div>
+<div class="font-headline-lg text-headline-lg text-tertiary">8,432</div>
+<div class="mt-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary">trending_down</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">-2.1% vs yesterday</span>
+</div>
+</div>
+<!-- Threats Caught by AI (Glow) -->
+<div class="bg-surface-container-highest rounded-xl p-4 shadow-[0_0_15px_rgba(77,142,255,0.15)] relative overflow-hidden group">
+<!-- Glow Effect border simulation via pseudo-element -->
+<div class="absolute inset-0 rounded-xl pointer-events-none" style="box-shadow: inset 0 0 0 1px theme('colors.primary')"></div>
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary/20 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex justify-between items-start mb-4 relative z-10">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">smart_toy</span> AI Intercepts
+        </span>
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+</div>
+<div class="font-headline-lg text-headline-lg text-on-surface relative z-10">1,894</div>
+<div class="mt-2 flex items-center gap-2 relative z-10">
+<span class="font-code-sm text-code-sm text-primary">High Confidence</span>
+</div>
+</div>
+</div>
+<!-- Main Content Area: Table + Slide-out -->
+<div class="flex flex-1 gap-margin overflow-hidden relative" style="height: calc(100vh - 16rem);">
+<!-- Live Feed Table -->
+<div class="flex-1 bg-surface-container rounded-xl shadow-md flex flex-col overflow-hidden transition-all duration-300" id="main-table-container">
+<!-- Table Header (Simulated) -->
+<div class="px-6 py-4 border-b border-outline-variant/30 flex items-center justify-between bg-surface-container-low">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary animate-pulse text-[20px]">stream</span> Live Query Stream
+        </h2>
+<div class="flex items-center gap-4">
+<button class="bg-surface-variant hover:bg-surface-bright text-on-surface font-body-sm text-body-sm px-3 py-1.5 rounded-lg flex items-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-[18px]">filter_list</span> Filter
+          </button>
+<button class="bg-surface-variant hover:bg-surface-bright text-on-surface font-body-sm text-body-sm px-3 py-1.5 rounded-lg flex items-center gap-2 transition-colors" id="pause-stream-btn">
+<span class="material-symbols-outlined text-[18px]" id="pause-icon">pause</span> <span id="pause-text">Pause</span>
+</button>
+</div>
+</div>
+<!-- Table Column Headers -->
+<div class="grid grid-cols-12 gap-4 px-6 py-3 bg-surface-container-lowest font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider sticky top-0 z-10">
+<div class="col-span-2">Timestamp</div>
+<div class="col-span-3">Domain</div>
+<div class="col-span-2">Source IP</div>
+<div class="col-span-2">Verdict</div>
+<div class="col-span-2">Detection</div>
+<div class="col-span-1 text-right">Conf</div>
+</div>
+<!-- Table Body (Scrollable) -->
+<div class="flex-1 overflow-y-auto" id="feed-body">
+<!-- Row 1 (Normal) -->
+<div class="grid grid-cols-12 gap-4 px-6 py-3 items-center hover:bg-surface-variant/50 transition-colors cursor-pointer border-b border-outline-variant/10 group">
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">10:42:01.045</div>
+<div class="col-span-3 font-code-md text-code-md text-on-surface truncate">api.legitimate-service.com</div>
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">192.168.1.104</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-primary/10 text-primary">Allowed</span>
+</div>
+<div class="col-span-2 text-on-surface-variant text-xs">-</div>
+<div class="col-span-1 flex items-center justify-end">-</div>
+</div>
+<!-- Row 2 (Blocked - Selected) -->
+<div class="grid grid-cols-12 gap-4 px-6 py-3 items-center bg-surface-variant/80 cursor-pointer border-b border-outline-variant/10 relative" id="selected-row">
+<!-- Active Glow Indicator -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary shadow-[0_0_8px_theme('colors.primary')]"></div>
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">10:42:00.912</div>
+<div class="col-span-3 font-code-md text-code-md text-error truncate font-bold">suspicious-update-server.tk</div>
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">10.0.45.22</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-error/10 text-error">Blocked</span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded border border-outline-variant text-[10px] uppercase text-on-surface-variant">AI Model</span>
+</div>
+<div class="col-span-1 flex items-center justify-end group/conf">
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-error h-1.5 rounded-full" style="width: 92%"></div>
+</div>
+<span class="absolute right-12 opacity-0 group-hover/conf:opacity-100 transition-opacity text-xs font-code-sm text-on-surface-variant bg-surface-container-highest px-1 rounded">92%</span>
+</div>
+</div>
+<!-- Row 3 (Flagged) -->
+<div class="grid grid-cols-12 gap-4 px-6 py-3 items-center hover:bg-surface-variant/50 transition-colors cursor-pointer border-b border-outline-variant/10 group">
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">10:41:59.441</div>
+<div class="col-span-3 font-code-md text-code-md text-tertiary truncate">telemetry.unknown-app.net</div>
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">192.168.1.15</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-tertiary/10 text-tertiary">Flagged</span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded border border-outline-variant text-[10px] uppercase text-on-surface-variant">Threat Intel</span>
+</div>
+<div class="col-span-1 flex items-center justify-end">
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-tertiary h-1.5 rounded-full" style="width: 65%"></div>
+</div>
+</div>
+</div>
+<!-- Row 4 (Normal) -->
+<div class="grid grid-cols-12 gap-4 px-6 py-3 items-center hover:bg-surface-variant/50 transition-colors cursor-pointer border-b border-outline-variant/10 group">
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">10:41:58.102</div>
+<div class="col-span-3 font-code-md text-code-md text-on-surface truncate">cdn.cloudflare.net</div>
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">10.0.45.22</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-primary/10 text-primary">Allowed</span>
+</div>
+<div class="col-span-2 text-on-surface-variant text-xs">-</div>
+<div class="col-span-1 flex items-center justify-end">-</div>
+</div>
+<!-- Row 5 (Blocked) -->
+<div class="grid grid-cols-12 gap-4 px-6 py-3 items-center hover:bg-surface-variant/50 transition-colors cursor-pointer border-b border-outline-variant/10 group">
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">10:41:55.773</div>
+<div class="col-span-3 font-code-md text-code-md text-error truncate">login-paypal-verify-account.com</div>
+<div class="col-span-2 font-code-sm text-code-sm text-on-surface-variant">192.168.1.88</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-error/10 text-error">Blocked</span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded border border-outline-variant text-[10px] uppercase text-on-surface-variant">Threat Intel</span>
+</div>
+<div class="col-span-1 flex items-center justify-end group/conf">
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-error h-1.5 rounded-full" style="width: 99%"></div>
+</div>
+<span class="absolute right-12 opacity-0 group-hover/conf:opacity-100 transition-opacity text-xs font-code-sm text-on-surface-variant bg-surface-container-highest px-1 rounded">99%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Slide-out Detail Panel -->
+<div class="w-[400px] bg-surface-container rounded-xl shadow-xl flex flex-col overflow-hidden transition-transform duration-300 transform translate-x-0" id="detail-panel">
+<!-- Panel Header -->
+<div class="px-6 py-4 bg-surface-container-low flex items-center justify-between relative">
+<div class="absolute bottom-0 left-0 w-full h-[1px] bg-gradient-to-r from-error/50 to-transparent"></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Query Details</h3>
+<button class="text-on-surface-variant hover:text-on-surface transition-colors" id="close-panel-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Panel Content (Scrollable) -->
+<div class="flex-1 overflow-y-auto p-6 space-y-6">
+<!-- Primary Meta -->
+<div>
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-1 uppercase tracking-wider">Requested Domain</div>
+<div class="font-code-md text-code-md text-error bg-error/5 p-3 rounded border border-error/20 break-all select-all">
+            suspicious-update-server.tk
+          </div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-1 uppercase tracking-wider">Timestamp</div>
+<div class="font-code-sm text-code-sm text-on-surface">2023-10-27 10:42:00.912 UTC</div>
+</div>
+<div>
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-1 uppercase tracking-wider">Verdict</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-error/10 text-error border border-error/20">Blocked</span>
+</div>
+</div>
+<!-- Threat Intelligence -->
+<div class="bg-surface-container-highest rounded-lg p-4">
+<div class="font-label-caps text-label-caps text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">smart_toy</span> AI Analysis Results
+          </div>
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<span class="text-xs text-on-surface-variant">Overall Confidence</span>
+<span class="font-code-sm text-code-sm text-error">92%</span>
+</div>
+<div class="w-full bg-surface-container-lowest rounded-full h-1.5 overflow-hidden">
+<div class="bg-error h-1.5 rounded-full" style="width: 92%"></div>
+</div>
+<div class="pt-2 grid grid-cols-2 gap-2 text-xs">
+<div class="flex flex-col gap-1">
+<span class="text-on-surface-variant">DGA Probability</span>
+<span class="font-code-sm text-on-surface">87%</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-on-surface-variant">Age Anomaly</span>
+<span class="font-code-sm text-error">98% (&lt; 24h)</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-on-surface-variant">Entropy Score</span>
+<span class="font-code-sm text-on-surface">4.82</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-on-surface-variant">Model Version</span>
+<span class="font-code-sm text-on-surface-variant">v2.4.1-prod</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Network Context -->
+<div>
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-2 uppercase tracking-wider">Network Context</div>
+<table class="w-full text-left text-xs font-code-sm">
+<tbody class="divide-y divide-outline-variant/20">
+<tr>
+<td class="py-2 text-on-surface-variant w-1/3">Source IP</td>
+<td class="py-2 text-on-surface">10.0.45.22</td>
+</tr>
+<tr>
+<td class="py-2 text-on-surface-variant">Source Mac</td>
+<td class="py-2 text-on-surface">00:1A:2B:3C:4D:5E</td>
+</tr>
+<tr>
+<td class="py-2 text-on-surface-variant">VLAN ID</td>
+<td class="py-2 text-on-surface">402 (Dev_Segment)</td>
+</tr>
+<tr>
+<td class="py-2 text-on-surface-variant">Query Type</td>
+<td class="py-2 text-on-surface">A (IPv4)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Panel Actions -->
+<div class="p-4 border-t border-outline-variant/30 bg-surface-container-low flex gap-2">
+<button class="flex-1 bg-primary text-on-primary font-body-sm text-body-sm font-medium py-2 rounded-lg hover:bg-primary/90 transition-colors">
+          Add to Allowlist
+        </button>
+<button class="bg-surface-variant text-on-surface p-2 rounded-lg hover:bg-surface-bright transition-colors" title="Copy Details">
+<span class="material-symbols-outlined text-[20px]">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple interaction for detail panel toggle
+  const closeBtn = document.getElementById('close-panel-btn');
+  const panel = document.getElementById('detail-panel');
+  const selectedRow = document.getElementById('selected-row');
+
+  closeBtn.addEventListener('click', () => {
+    panel.classList.add('translate-x-[110%]', 'hidden'); // hide with translation
+    selectedRow.classList.remove('bg-surface-variant/80');
+    selectedRow.querySelector('div.absolute').classList.add('hidden'); // hide glow line
+  });
+
+  // Simple Pause/Play toggle
+  const pauseBtn = document.getElementById('pause-stream-btn');
+  const pauseIcon = document.getElementById('pause-icon');
+  const pauseText = document.getElementById('pause-text');
+  let isPaused = false;
+
+  pauseBtn.addEventListener('click', () => {
+    isPaused = !isPaused;
+    if (isPaused) {
+      pauseIcon.textContent = 'play_arrow';
+      pauseText.textContent = 'Resume';
+      pauseBtn.classList.add('text-tertiary');
+    } else {
+      pauseIcon.textContent = 'pause';
+      pauseText.textContent = 'Pause';
+      pauseBtn.classList.remove('text-tertiary');
+    }
+  });
+</script></main></div></body></html>

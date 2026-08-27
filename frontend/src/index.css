@@ -1,0 +1,316 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-container-highest: #32353c;
+  --color-primary-fixed: #d7e2ff;
+  --color-surface-bright: #363941;
+  --color-tertiary-fixed-dim: #ffb68b;
+  --color-primary-container: #498fff;
+  --color-surface-container-lowest: #0b0e15;
+  --color-on-secondary-fixed-variant: #591db3;
+  --color-on-primary: #002f68;
+  --color-on-error-container: #ffdad6;
+  --color-outline: #8d919a;
+  --color-secondary-fixed-dim: #c9aaff;
+  --color-error-container: #93000a;
+  --color-surface-container-low: #181c22;
+  --color-on-secondary-fixed: #250059;
+  --color-primary: #b3c5ff;
+  --color-on-primary-fixed-variant: #004491;
+  --color-on-surface-variant: #c3c6d0;
+  --color-on-tertiary: #4a2800;
+  --color-secondary-fixed: #e7d8ff;
+  --color-primary-fixed-dim: #b3c5ff;
+  --color-on-secondary-container: #e7d8ff;
+  --color-on-secondary: #3f008d;
+  --color-tertiary-fixed: #ffdbcb;
+  --color-on-surface: #e1e2e9;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-surface-variant: #43474e;
+  --color-on-primary-fixed: #001a43;
+  --color-surface-container-high: #272a31;
+  --color-surface-dim: #10141a;
+  --color-on-tertiary-container: #ffdbcb;
+  --color-on-primary-container: #d7e2ff;
+  --color-on-tertiary-fixed: #331800;
+  --color-secondary-container: #591db3;
+  --color-secondary: #c9aaff;
+  --color-surface-container: #1c2026;
+  --color-tertiary: #ffb68b;
+  --color-on-tertiary-fixed-variant: #683c16;
+  --color-outline-variant: #43474e;
+  --color-tertiary-container: #683c16;
+  --color-surface: #10141a;
+
+  --font-body-md: "Inter", sans-serif;
+  --font-code-sm: "IBM Plex Mono", monospace;
+  --font-body-sm: "Inter", sans-serif;
+  --font-headline-lg: "Inter", sans-serif;
+  --font-headline-md: "Inter", sans-serif;
+  --font-label-caps: "Inter", sans-serif;
+  --font-headline-sm: "Inter", sans-serif;
+  --font-code-md: "IBM Plex Mono", monospace;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+@layer base {
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overscroll-behavior: none;
+  }
+
+  main> :first-child {
+    margin-top: 0 !important;
+  }
+
+  main> :last-child {
+    margin-bottom: 0 !important;
+  }
+
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes breathe {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.4;
+    transform: scale(0.9);
+  }
+}
+
+.animate-pulse-slow {
+  animation: breathe 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Aster Glass Access Button */
+.aster-glass-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 52px;
+  padding: 0 16px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 12px;
+  color: var(--color-tertiary-fixed-dim, rgba(255, 255, 255, 0.7));
+  background: transparent;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  width: 100%;
+}
+
+.aster-glass-button::before,
+.aster-glass-button::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  content: "";
+}
+
+.aster-glass-button::before {
+  background: rgba(23, 23, 23, 0.7);
+  box-shadow: inset 2px 4px 16px rgba(255, 255, 255, 0.06);
+  -webkit-backdrop-filter: blur(50px);
+  backdrop-filter: blur(50px);
+}
+
+.aster-glass-button::after {
+  z-index: 2;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  opacity: 0.25;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(170deg, #000, transparent 50%);
+  mask-image: linear-gradient(170deg, #000, transparent 50%);
+}
+
+.aster-glass-button__title {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.aster-glass-button__circle {
+  position: absolute;
+  z-index: 3;
+  top: calc(50% - 100px);
+  left: calc(50% - 100px);
+  width: 200px;
+  height: 200px;
+}
+
+.aster-glass-button__circle::before,
+.aster-glass-button__circle::after {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  content: "";
+}
+
+.aster-glass-button__circle::before {
+  background: conic-gradient(from 180deg, rgba(255, 255, 255, 0.012) 180deg, rgba(255, 255, 255, 0.05) 360deg);
+  filter: blur(15px);
+  animation: aster-button-circle 3.6s linear infinite;
+  transition: opacity 0.5s;
+}
+
+.aster-glass-button__circle::after {
+  inset: 30px;
+  background: rgba(255, 255, 255, 0.12);
+  opacity: 0;
+  filter: blur(5px);
+  transform: scale(0.5);
+  transition: opacity 0.5s, transform 0.7s;
+  -webkit-mask-image: radial-gradient(50% 50%, #000, rgba(23, 23, 23, 0));
+  mask-image: radial-gradient(50% 50%, #000, rgba(23, 23, 23, 0));
+}
+
+.aster-glass-button:hover .aster-glass-button__circle::before {
+  opacity: 0;
+}
+
+.aster-glass-button:hover .aster-glass-button__circle::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.aster-glass-button:active {
+  transform: scale(0.98);
+}
+
+@keyframes aster-button-circle {
+  0% {
+    transform: translate(0) rotate(0);
+  }
+
+  25% {
+    transform: translateX(-30px) rotate(90deg);
+  }
+
+  50% {
+    transform: translate(0) rotate(180deg);
+  }
+
+  75% {
+    transform: translateX(30px) rotate(270deg);
+  }
+
+  100% {
+    transform: translate(0) rotate(360deg);
+  }
+}
+
+@keyframes rotate-gradient {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes borderBeamRotation {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* Premium Button Utility */
+.premium-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 0;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.1), 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.premium-button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.2), 0 8px 24px rgba(105, 143, 255, 0.15);
+  transform: translateY(-1px);
+}
+
+.premium-button:active {
+  transform: translateY(1px);
+}
+
+/* Glass Card Utility */
+.glass-card {
+  position: relative;
+  background: rgba(10, 10, 12, 0.85); /* Deep stark dark */
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08); /* Slightly more visible border */
+  border-top: 1px solid rgba(255, 255, 255, 0.25); /* Intense top border reflection */
+  border-radius: 16px; /* Back to a tighter radius like in the image */
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow:
+    0 32px 64px -16px rgba(0, 0, 0, 1),
+    inset 0 1px 1px rgba(255, 255, 255, 0.15); /* Secondary inner top reflection */
+}
+
+.glass-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.8) 50%, transparent 100%);
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.glass-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.glass-card:hover {
+  background: rgba(15, 15, 18, 0.9);
+  border-top-color: rgba(255, 255, 255, 0.35);
+  box-shadow:
+    0 40px 80px -16px rgba(0, 0, 0, 1),
+    inset 0 1px 2px rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.glass-card:hover::before {
+  opacity: 1;
+}

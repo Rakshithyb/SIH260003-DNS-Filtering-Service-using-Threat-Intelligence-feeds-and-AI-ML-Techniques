@@ -1,0 +1,144 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"background":"#0f131e","surface":"#0f131e","on-surface":"#dfe2f2","primary":"#adc6ff"}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-background flex items-center justify-center min-h-screen"><main class="w-full max-w-md mx-auto p-margin bg-surface-container rounded-xl shadow-2xl border border-outline-variant"><div class="flex flex-col w-full h-full min-h-[600px] relative overflow-hidden bg-background">
+<!-- Subtle network background decoration -->
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none flex items-center justify-center">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="grid" patternunits="userSpaceOnUse" width="40">
+<path class="text-primary-fixed/20" d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="1"></path>
+<circle class="text-primary-fixed/40" cx="0" cy="0" fill="currentColor" r="2"></circle>
+</pattern>
+<radialgradient cx="50%" cy="50%" fx="50%" fy="50%" id="glow" r="50%">
+<stop class="text-primary-container" offset="0%" stop-color="currentColor" stop-opacity="0.15"></stop>
+<stop class="text-background" offset="100%" stop-color="currentColor" stop-opacity="0"></stop>
+</radialgradient>
+</defs>
+<rect fill="url(#grid)" height="100%" width="100%"></rect>
+<rect fill="url(#glow)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<div class="flex-1 flex flex-col items-center justify-center p-gutter z-10 relative">
+<!-- Auth Card -->
+<div class="w-full max-w-sm bg-surface-container rounded-xl shadow-2xl relative overflow-hidden group">
+<!-- Top active edge glow -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-primary transform origin-left transition-transform duration-500 ease-out scale-x-0 group-hover:scale-x-100"></div>
+<div class="p-8 flex flex-col gap-8">
+<!-- Header -->
+<div class="flex flex-col items-center text-center gap-2">
+<div class="w-12 h-12 bg-surface rounded-lg flex items-center justify-center shadow-inner mb-2 relative">
+<div class="absolute inset-0 rounded-lg shadow-[0_0_15px_rgba(173,198,255,0.1)]"></div>
+<span class="material-symbols-outlined text-primary text-[28px]" style="font-variation-settings: 'FILL' 1;">shield_lock</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-surface">SOC Command</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Authentication Required</p>
+</div>
+<!-- Form -->
+<form class="flex flex-col gap-5" id="loginForm">
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider" for="email">Operator ID</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[18px]">badge</span>
+<input autocomplete="off" class="w-full bg-surface-container-low text-on-surface font-code-sm text-code-sm rounded-lg py-3 pl-10 pr-4 outline-none transition-all duration-300 focus:shadow-[0_0_15px_rgba(173,198,255,0.15)] placeholder:text-outline/50 shadow-inner" id="email" placeholder="SOC-OP-XXXX" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider" for="password">Access Clearance</label>
+<a class="font-label-caps text-label-caps text-primary hover:text-primary-fixed transition-colors" href="#">Reset Key</a>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[18px]">key</span>
+<input class="w-full bg-surface-container-low text-on-surface font-code-sm text-code-sm rounded-lg py-3 pl-10 pr-4 outline-none transition-all duration-300 focus:shadow-[0_0_15px_rgba(173,198,255,0.15)] placeholder:text-outline/50 shadow-inner" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="flex items-center gap-3 mt-1">
+<button aria-checked="false" class="w-5 h-5 rounded bg-surface-container-low flex items-center justify-center transition-colors shadow-inner" id="rememberToggle" role="switch" type="button">
+<span class="material-symbols-outlined text-[14px] text-primary opacity-0 transition-opacity" style="font-variation-settings: 'FILL' 1;">check</span>
+</button>
+<span class="font-body-sm text-body-sm text-on-surface-variant cursor-pointer select-none" onclick="document.getElementById('rememberToggle').click()">Maintain session</span>
+</div>
+<button class="w-full bg-primary text-on-primary font-headline-sm text-headline-sm rounded-lg py-3 mt-2 flex items-center justify-center gap-2 hover:bg-primary-fixed transition-all duration-300 shadow-md group/btn relative overflow-hidden" type="submit">
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-out"></div>
+<span class="relative z-10 font-medium">Initialize Session</span>
+<span class="material-symbols-outlined relative z-10 text-[20px] transition-transform duration-300 group-hover/btn:translate-x-1">login</span>
+</button>
+</form>
+<!-- Threat Intel Footer -->
+<div class="flex items-center justify-center gap-2 pt-4 shadow-[0_-1px_0_rgba(255,255,255,0.05)]">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant/70 uppercase tracking-widest">Protected by AI Threat Intelligence</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Input focus effects
+      const inputs = document.querySelectorAll('input');
+      inputs.forEach(input => {
+        input.addEventListener('focus', function() {
+          this.parentElement.querySelector('.material-symbols-outlined').classList.remove('text-on-surface-variant');
+          this.parentElement.querySelector('.material-symbols-outlined').classList.add('text-primary');
+          this.parentElement.classList.add('shadow-[inset_2px_0_0_#adc6ff]');
+        });
+        input.addEventListener('blur', function() {
+          this.parentElement.querySelector('.material-symbols-outlined').classList.add('text-on-surface-variant');
+          this.parentElement.querySelector('.material-symbols-outlined').classList.remove('text-primary');
+          this.parentElement.classList.remove('shadow-[inset_2px_0_0_#adc6ff]');
+        });
+      });
+
+      // Custom Checkbox
+      const toggle = document.getElementById('rememberToggle');
+      toggle.addEventListener('click', function() {
+        const isChecked = this.getAttribute('aria-checked') === 'true';
+        this.setAttribute('aria-checked', !isChecked);
+        
+        if (!isChecked) {
+          this.classList.replace('bg-surface-container-low', 'bg-primary-container');
+          this.querySelector('span').classList.remove('opacity-0');
+        } else {
+          this.classList.replace('bg-primary-container', 'bg-surface-container-low');
+          this.querySelector('span').classList.add('opacity-0');
+        }
+      });
+
+      // Form Submit Simulation
+      const form = document.getElementById('loginForm');
+      const submitBtn = form.querySelector('button[type="submit"]');
+      
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btnText = submitBtn.querySelector('span:first-of-type');
+        const btnIcon = submitBtn.querySelector('span:last-of-type');
+        const originalText = btnText.innerText;
+        
+        // Loading state
+        btnText.innerText = 'Authenticating...';
+        btnIcon.innerText = 'sync';
+        btnIcon.classList.add('animate-spin');
+        submitBtn.classList.add('opacity-80', 'cursor-wait');
+        
+        setTimeout(() => {
+          btnText.innerText = 'Access Granted';
+          btnIcon.innerText = 'check_circle';
+          btnIcon.classList.remove('animate-spin');
+          submitBtn.classList.replace('bg-primary', 'bg-[#10B981]'); // Temporary success color for feedback
+          submitBtn.classList.replace('text-on-primary', 'text-surface-container-lowest');
+          
+          setTimeout(() => {
+            // Reset
+            btnText.innerText = originalText;
+            btnIcon.innerText = 'login';
+            submitBtn.classList.replace('bg-[#10B981]', 'bg-primary');
+            submitBtn.classList.replace('text-surface-container-lowest', 'text-on-primary');
+            submitBtn.classList.remove('opacity-80', 'cursor-wait');
+          }, 1500);
+        }, 1200);
+      });
+    });
+  </script>
+</div></main></body></html>
